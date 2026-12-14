@@ -1,0 +1,462 @@
+{
+ "version": 1,
+ "base_url": "https://raw.githubusercontent.com/448p8nvg7r-lgtm/qualitative-gis-data/main/municipios/",
+ "municipios": {
+  "utuado": {
+   "name": "Utuado",
+   "file": "utuado.zip",
+   "bytes": 13918138,
+   "sha256": "0527381bd92a8f7516fa54673616dd020e9797e02226e6953776992904f6f17c"
+  },
+  "mayaguez": {
+   "name": "Mayagüez",
+   "file": "mayaguez.zip",
+   "bytes": 12783502,
+   "sha256": "11d982ebbe5852505a2101e8471ae13c4e5d9d355bc58211f86c1d7693db7f06"
+  },
+  "ponce": {
+   "name": "Ponce",
+   "file": "ponce.zip",
+   "bytes": 14603863,
+   "sha256": "616be9e1343a1ade5c20735275919d17a3f3f9251aa1f9802d7121d5812bbd93"
+  },
+  "adjuntas": {
+   "name": "Adjuntas",
+   "file": "adjuntas.zip",
+   "bytes": 13791517,
+   "sha256": "c19ac07e40675569041934ae279e5bb042a7b248dcfe6276f0f5f10bbb59f663"
+  },
+  "san_juan": {
+   "name": "San Juan",
+   "file": "san_juan.zip",
+   "bytes": 20352184,
+   "sha256": "ab8d42b06b6fa97672a3540b364dbc0d133dacd15942f5465a60c0489014364e"
+  },
+  "bayamon": {
+   "name": "Bayamón",
+   "file": "bayamon.zip",
+   "bytes": 18865299,
+   "sha256": "ca12d9a723f5a95cb5b54b1832c319233ff87a72fb41395a2ba065c1a857602f"
+  },
+  "guaynabo": {
+   "name": "Guaynabo",
+   "file": "guaynabo.zip",
+   "bytes": 15422904,
+   "sha256": "3ae9e965ec80ae42b748ee8d90aca5dc21b6c8bb741e6ee3403cce07f2087aa9"
+  },
+  "catano": {
+   "name": "Cataño",
+   "file": "catano.zip",
+   "bytes": 9349072,
+   "sha256": "2c71def25e3b3387de93efb5c7f6defaed425c0bbc4c5877782ed01c7d22c104"
+  },
+  "carolina": {
+   "name": "Carolina",
+   "file": "carolina.zip",
+   "bytes": 17593951,
+   "sha256": "877c491cdac28dd74e7845f1f023b8f8c3795da3b0331f74577a5d88dcc47985"
+  },
+  "trujillo_alto": {
+   "name": "Trujillo Alto",
+   "file": "trujillo_alto.zip",
+   "bytes": 14450017,
+   "sha256": "a957b32e3c4bdbf362ae79198c1ebde29f9c60b63b2b9ff498ef33cab84c7c7d"
+  },
+  "loiza": {
+   "name": "Loíza",
+   "file": "loiza.zip",
+   "bytes": 11096264,
+   "sha256": "ccb05c640726c6b1b4e31701dd68a5aa70dadb0ef2da4862182be18077837820"
+  },
+  "canovanas": {
+   "name": "Canóvanas",
+   "file": "canovanas.zip",
+   "bytes": 13290021,
+   "sha256": "0f0db4538645b440617261e06d2cd76d20e30ccb0f65b310cbc79d1b9e0132e4"
+  },
+  "toa_baja": {
+   "name": "Toa Baja",
+   "file": "toa_baja.zip",
+   "bytes": 12983845,
+   "sha256": "4214e64537fb261ea4d1b77deff72ffa3372092b64c8fc913b9731f04e615003"
+  },
+  "toa_alta": {
+   "name": "Toa Alta",
+   "file": "toa_alta.zip",
+   "bytes": 13406529,
+   "sha256": "0633f339d7438a4884c1e2ffacc55c3b721155e123a27d791b9e295124a1f010"
+  },
+  "dorado": {
+   "name": "Dorado",
+   "file": "dorado.zip",
+   "bytes": 11164544,
+   "sha256": "57f9971732bfb62cf4c267744c43f08316c214a2d530838db97afa46c6a8d311"
+  },
+  "vega_alta": {
+   "name": "Vega Alta",
+   "file": "vega_alta.zip",
+   "bytes": 9473965,
+   "sha256": "118891df825f6f362e43debc15f5ee1227ee3a2428fbe54dd81aa9d7fbb57127"
+  },
+  "corozal": {
+   "name": "Corozal",
+   "file": "corozal.zip",
+   "bytes": 12911162,
+   "sha256": "6b30ab7e2493de822a23da6425a7ab2eab2473c3e98cafaa3e98b00ecfe2cca8"
+  },
+  "naranjito": {
+   "name": "Naranjito",
+   "file": "naranjito.zip",
+   "bytes": 13894717,
+   "sha256": "229021fa221d32bf80990b421f747844fb5febc12a84bba4aa50e71b7836dc79"
+  },
+  "aguas_buenas": {
+   "name": "Aguas Buenas",
+   "file": "aguas_buenas.zip",
+   "bytes": 16672690,
+   "sha256": "203a1b71cb8dd4fce8cc12ac4e8e30d21d70bb78f5ccda50075bde1803a7b560"
+  },
+  "comerio": {
+   "name": "Comerío",
+   "file": "comerio.zip",
+   "bytes": 13641397,
+   "sha256": "31d742a332ab2f759eb6189e6cbf751704daac6eaa8729c23b8ee50c367d9783"
+  },
+  "barranquitas": {
+   "name": "Barranquitas",
+   "file": "barranquitas.zip",
+   "bytes": 12660017,
+   "sha256": "64d7ba183ff4815b3b783452dd54c7f1232777a679e90f2a0e13bec9c0d1ceb9"
+  },
+  "caguas": {
+   "name": "Caguas",
+   "file": "caguas.zip",
+   "bytes": 21636708,
+   "sha256": "6505ff3e73caabacebf04be38f6b7b2bbf30253c8b4d16af976f66d2f278e474"
+  },
+  "gurabo": {
+   "name": "Gurabo",
+   "file": "gurabo.zip",
+   "bytes": 16746621,
+   "sha256": "a778af822f6352aeadc42fe956c7f6718e180ba710eab0e776bc77264bb09903"
+  },
+  "juncos": {
+   "name": "Juncos",
+   "file": "juncos.zip",
+   "bytes": 13620612,
+   "sha256": "93e0dc053bbbabce944fe62df985e110e7d771bef13adae45aef22db62443b36"
+  },
+  "cidra": {
+   "name": "Cidra",
+   "file": "cidra.zip",
+   "bytes": 14517173,
+   "sha256": "8aa6e7c4ba52c298704c419c7f9963897dbca67f6ff74a247ce6eaab6f830d91"
+  },
+  "san_lorenzo": {
+   "name": "San Lorenzo",
+   "file": "san_lorenzo.zip",
+   "bytes": 15396885,
+   "sha256": "6638e6d74e84a0a51c259fff0be0d8058f827304094f74895873373771389584"
+  },
+  "aibonito": {
+   "name": "Aibonito",
+   "file": "aibonito.zip",
+   "bytes": 11049662,
+   "sha256": "df65a33b3ce6f79c67a4eb5245bf0d138af181a641a60f1d45bb666d2de26eb6"
+  },
+  "aguada": {
+   "name": "Aguada",
+   "file": "aguada.zip",
+   "bytes": 7490149,
+   "sha256": "ec1f1bcdb8ee88854595cf45eafbc38b6637bb51862cfd9069daae01860ef7ba"
+  },
+  "aguadilla": {
+   "name": "Aguadilla",
+   "file": "aguadilla.zip",
+   "bytes": 7548744,
+   "sha256": "49b4d1dbf72a45742aa6f2530821342affeb95ab0f04158c3506d2a33947bca8"
+  },
+  "anasco": {
+   "name": "Añasco",
+   "file": "anasco.zip",
+   "bytes": 9669539,
+   "sha256": "d24fe17ee1260d8efc074a626ccacfd4655968563357f0ecb315f1cfc5082377"
+  },
+  "arecibo": {
+   "name": "Arecibo",
+   "file": "arecibo.zip",
+   "bytes": 11735208,
+   "sha256": "bb4070aad580aaf33ac048856fb478e736fb84ffb51eef73ab3d78c2ac6a1c3b"
+  },
+  "arroyo": {
+   "name": "Arroyo",
+   "file": "arroyo.zip",
+   "bytes": 6645421,
+   "sha256": "71d1921f3d5528426ef11ecbdad44cae1adebc79a7cd08f0d836cdd1c96dbe91"
+  },
+  "barceloneta": {
+   "name": "Barceloneta",
+   "file": "barceloneta.zip",
+   "bytes": 6100569,
+   "sha256": "1218be50fd59f89ba5db46755e4db58a5a06d015ddf5bb07c4ab95c46794ff88"
+  },
+  "cabo_rojo": {
+   "name": "Cabo Rojo",
+   "file": "cabo_rojo.zip",
+   "bytes": 9935807,
+   "sha256": "d33e370b3f46d9537ee0f1c7a581e28e3810e82668418659965725a818888921"
+  },
+  "camuy": {
+   "name": "Camuy",
+   "file": "camuy.zip",
+   "bytes": 7907504,
+   "sha256": "6a6b3add67bad9bad700afee875653ae63621a8941b21af437226f38838d7d1f"
+  },
+  "cayey": {
+   "name": "Cayey",
+   "file": "cayey.zip",
+   "bytes": 13950738,
+   "sha256": "d09963b1798bc1cb0bc24c2ac80f283a272742a482c2fc0546e86edeabf65eab"
+  },
+  "ceiba": {
+   "name": "Ceiba",
+   "file": "ceiba.zip",
+   "bytes": 9438676,
+   "sha256": "8270b9112e86797bc29763e86f6405e30a8c1163eed499e8dfc9bdf5d088576e"
+  },
+  "ciales": {
+   "name": "Ciales",
+   "file": "ciales.zip",
+   "bytes": 14414562,
+   "sha256": "60406abb3a7b228a057384f8378c0d69704626b3db9dcd3ed8b7ab9cf26c0b07"
+  },
+  "coamo": {
+   "name": "Coamo",
+   "file": "coamo.zip",
+   "bytes": 13521848,
+   "sha256": "7c81fec1af4b492f9043ad1f392f6465613fb08611f6de90d6f8d7a082a73611"
+  },
+  "fajardo": {
+   "name": "Fajardo",
+   "file": "fajardo.zip",
+   "bytes": 8619801,
+   "sha256": "f489a2566a7807208ba64f3859c0c25e16db0785d5fe804eb38289fdfdb168cf"
+  },
+  "florida": {
+   "name": "Florida",
+   "file": "florida.zip",
+   "bytes": 6704356,
+   "sha256": "303a4c81dc5dca51d0fa955ffc16c8e5071404f97809ee4f79f838eeaf047008"
+  },
+  "guanica": {
+   "name": "Guánica",
+   "file": "guanica.zip",
+   "bytes": 7491277,
+   "sha256": "33d7c23ccdadb010e052d9297c6d80fd29e851d17f8a4ecddfec6f846b5b4ac0"
+  },
+  "guayama": {
+   "name": "Guayama",
+   "file": "guayama.zip",
+   "bytes": 12066650,
+   "sha256": "f3a7658768d275c291be4c8ea23fb8d0ea273f7f939cece1318484f25da3c870"
+  },
+  "guayanilla": {
+   "name": "Guayanilla",
+   "file": "guayanilla.zip",
+   "bytes": 10725111,
+   "sha256": "e272cd21417114776c9e6d076ddba08e0e373296acd3775f1997400aee644690"
+  },
+  "hatillo": {
+   "name": "Hatillo",
+   "file": "hatillo.zip",
+   "bytes": 7901295,
+   "sha256": "7c47ed996f3b901e2bb1a0bdb8ae4cff87edb465cdcb418565a9cb3cc00b17d8"
+  },
+  "hormigueros": {
+   "name": "Hormigueros",
+   "file": "hormigueros.zip",
+   "bytes": 8005981,
+   "sha256": "7473bbf6d9b9bd3aa865d0acc958a781dc537721d5518e95666cc59e7ec9010e"
+  },
+  "humacao": {
+   "name": "Humacao",
+   "file": "humacao.zip",
+   "bytes": 11646912,
+   "sha256": "364f4bed9bbdf19ed4949a4636a0283e4985c88c8b27f5c6de8df53ffff873d6"
+  },
+  "isabela": {
+   "name": "Isabela",
+   "file": "isabela.zip",
+   "bytes": 9379118,
+   "sha256": "e7f4c546caa388f81e696e1306b4f999c0d681c3078ec05b570f54528c1d9453"
+  },
+  "jayuya": {
+   "name": "Jayuya",
+   "file": "jayuya.zip",
+   "bytes": 12002497,
+   "sha256": "aa7e354052266d13e7ee4d96cbaf2314a51ff2cb0b344f56e4cd58d1136872e9"
+  },
+  "juana_diaz": {
+   "name": "Juana Díaz",
+   "file": "juana_diaz.zip",
+   "bytes": 12202029,
+   "sha256": "f23f93dda40e69e3574d242201a2d78980c65487d3a4320b94a9b19ece57d906"
+  },
+  "lajas": {
+   "name": "Lajas",
+   "file": "lajas.zip",
+   "bytes": 9187257,
+   "sha256": "b22ecf7c1620fca9b315f7e72abf267389e21850e84659a6feadc642d5e43bdb"
+  },
+  "lares": {
+   "name": "Lares",
+   "file": "lares.zip",
+   "bytes": 12284005,
+   "sha256": "84c637bc562490f29c95e31eb16f57ccc715590a71b32dc3999c01a9ab0a5156"
+  },
+  "las_marias": {
+   "name": "Las Marías",
+   "file": "las_marias.zip",
+   "bytes": 12798206,
+   "sha256": "85435ab514f4a77cc070a1aadc97cefa9ce1c636bbd1d14e9324f30a03194f00"
+  },
+  "las_piedras": {
+   "name": "Las Piedras",
+   "file": "las_piedras.zip",
+   "bytes": 14201913,
+   "sha256": "5fafcab1f495d3530877d746dc4482db24503eecf819efbcfd41d71ad401179c"
+  },
+  "luquillo": {
+   "name": "Luquillo",
+   "file": "luquillo.zip",
+   "bytes": 7282560,
+   "sha256": "edfd63fc95822afba75bbb81f977646ce24d5def4bd4fad3ba5c3222f6f83b77"
+  },
+  "manati": {
+   "name": "Manatí",
+   "file": "manati.zip",
+   "bytes": 8665155,
+   "sha256": "f5abf2af92b469f11bd6461b79b3ddfd8fd840765bacc02e5b3d4ac4bb37561d"
+  },
+  "maricao": {
+   "name": "Maricao",
+   "file": "maricao.zip",
+   "bytes": 12825149,
+   "sha256": "fca3cac1484146da56c8a4ce0a6b504c081dd931fce4e2df6b7e3ac8d03fd965"
+  },
+  "maunabo": {
+   "name": "Maunabo",
+   "file": "maunabo.zip",
+   "bytes": 7220909,
+   "sha256": "afab68c6af26bed50a1185ff42a645ab9cfa842f59d4e46f3956c486145d3bf1"
+  },
+  "moca": {
+   "name": "Moca",
+   "file": "moca.zip",
+   "bytes": 9325767,
+   "sha256": "91954ef775da5c9d9ec2d1b30def043660bbc9575d38399fa9ef6f37bade891a"
+  },
+  "morovis": {
+   "name": "Morovis",
+   "file": "morovis.zip",
+   "bytes": 10886196,
+   "sha256": "b2e21a23af090b97216c6dcdaeae703e2798eb6e930ac7c4520d96b57a725fbd"
+  },
+  "naguabo": {
+   "name": "Naguabo",
+   "file": "naguabo.zip",
+   "bytes": 11525657,
+   "sha256": "b0531b1454f5d927ecfd3437bbd2e63b40a3cb2ced4f22b376658ec79700ad0d"
+  },
+  "orocovis": {
+   "name": "Orocovis",
+   "file": "orocovis.zip",
+   "bytes": 14974953,
+   "sha256": "557bd07d5740b4a29dc1928e1151ba342cac37391341b4c7ac505fdf5da4318b"
+  },
+  "patillas": {
+   "name": "Patillas",
+   "file": "patillas.zip",
+   "bytes": 11378637,
+   "sha256": "5337cff18ea0eaa6060b8e8d176827e313029fda82b7d7a17f6dffdde054889b"
+  },
+  "penuelas": {
+   "name": "Peñuelas",
+   "file": "penuelas.zip",
+   "bytes": 9837139,
+   "sha256": "848f52b88912e18c9a8a87a852652c65eb9c969ac79ee0a8b7e7cda68e8d2562"
+  },
+  "quebradillas": {
+   "name": "Quebradillas",
+   "file": "quebradillas.zip",
+   "bytes": 6970702,
+   "sha256": "25a18c12af6dbbf4c4257e3d9c35d537db05d53086b255e79bf39ea05c581dcd"
+  },
+  "rincon": {
+   "name": "Rincón",
+   "file": "rincon.zip",
+   "bytes": 5520967,
+   "sha256": "22a1e0af31f8d7ad375f3bd39db99cdd8b1a6d74a9388e545309b12fb8c49e06"
+  },
+  "rio_grande": {
+   "name": "Río Grande",
+   "file": "rio_grande.zip",
+   "bytes": 12227642,
+   "sha256": "cc0dc297cbcf74a550cf5ea4e827c0e4a4d37c9d8926ad086ac0f51a509cffdf"
+  },
+  "sabana_grande": {
+   "name": "Sabana Grande",
+   "file": "sabana_grande.zip",
+   "bytes": 10062201,
+   "sha256": "59053ae0c1bd7d871dbab51a9172688d1a0cd29916e1d41a8700b37f85c4e157"
+  },
+  "salinas": {
+   "name": "Salinas",
+   "file": "salinas.zip",
+   "bytes": 11148102,
+   "sha256": "734049479d7db7cc353afb0a143556ced4144094544b3e02b95db452dec5f947"
+  },
+  "san_german": {
+   "name": "San Germán",
+   "file": "san_german.zip",
+   "bytes": 11683237,
+   "sha256": "211222db59c3fb4e1ef93986133d9474f6802d12a5a14698a21e88739f629e63"
+  },
+  "san_sebastian": {
+   "name": "San Sebastián",
+   "file": "san_sebastian.zip",
+   "bytes": 13161899,
+   "sha256": "69b7f9c433a1c4afa29e59044968d592efdbcbb622cda1d04b7a2489bb4d4c47"
+  },
+  "santa_isabel": {
+   "name": "Santa Isabel",
+   "file": "santa_isabel.zip",
+   "bytes": 7652218,
+   "sha256": "7a08248c5b38659d2a2b31c7eb7935596c84e710cbabe151904a62a06d9a7d15"
+  },
+  "vega_baja": {
+   "name": "Vega Baja",
+   "file": "vega_baja.zip",
+   "bytes": 9650462,
+   "sha256": "9b2f0e5731621129d5d0ec668a23766e4ea3e5290606181e65b6da0d831876e4"
+  },
+  "villalba": {
+   "name": "Villalba",
+   "file": "villalba.zip",
+   "bytes": 11239355,
+   "sha256": "e6a389d7fb26d96338f9a2dd49a80aa561aeba64e47aca5670cee5566a10b9c5"
+  },
+  "yabucoa": {
+   "name": "Yabucoa",
+   "file": "yabucoa.zip",
+   "bytes": 12283432,
+   "sha256": "43f0edeb3479bbb3e0677174dd274c07fa12e7d519576450015f52bb6bbe9d37"
+  },
+  "yauco": {
+   "name": "Yauco",
+   "file": "yauco.zip",
+   "bytes": 11821993,
+   "sha256": "122e543c96c56a95d1fa354e06fe1d8718dc13f93c7cf9415ca1bf5e71507549"
+  }
+ }
+}
